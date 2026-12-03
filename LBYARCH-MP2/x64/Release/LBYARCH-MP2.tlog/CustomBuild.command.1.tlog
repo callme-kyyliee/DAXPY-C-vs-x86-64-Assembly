@@ -1,0 +1,2 @@
+^C:\USERS\LENOVO\DESKTOP\SCHOOL\INTSY,ADPRG,ARCH2,SSWENG\LBYARCH-MP2\ASSEMBLY\DAXPY.ASM
+C:\nasm\nasm.exe -f win64 "C:\Users\Lenovo\Desktop\School\intsy,adprg,arch2,ssweng\LBYARCH-MP2\Assembly\daxpy.asm" -o "LBYARCH-MP2\x64\Release\daxpy_asm.obj"

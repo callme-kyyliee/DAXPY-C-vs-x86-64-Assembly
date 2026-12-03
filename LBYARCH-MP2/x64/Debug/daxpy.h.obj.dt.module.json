@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "LBYARCH-MP2\\x64\\Debug\\daxpy.obj",
+            "outputs": [
+                "LBYARCH-MP2\\x64\\Debug\\daxpy.h.obj.dt.module.json",
+                "LBYARCH-MP2\\x64\\Debug\\daxpy.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
