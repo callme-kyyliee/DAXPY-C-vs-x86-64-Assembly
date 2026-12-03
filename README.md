@@ -6,9 +6,9 @@ Cameron, Mariazeta Kylie (S30E)
 
 Demo Video (5–10 mins): [Insert Google Drive / YouTube Link Here]
 
-======================================================================
+============================================
 1. PROJECT OVERVIEW
-======================================================================
+============================================
 
 This project implements the DAXPY (Z[i] = A * X[i] + Y[i]) vector operation on double-precision floating-point arrays using two kernels called from a C driver program (main.c):
 
@@ -22,10 +22,9 @@ Vector Sizes Tested:
 
 Note on n = 2^30: Allocating four double-precision vectors (X, Y, Z_C, and Z_Asm) simultaneously at n = 2^30 requires 4 x 8 GB = 32 GB of contiguous memory, which exceeds our test machine's available physical RAM. Per the project guidelines, the maximum vector length was reduced to n = 2^28 (8 GB total across the four vectors), which ran reliably without disk paging.
 
-======================================================================
+============================================
 2. PROJECT STRUCTURE
-======================================================================
-
+============================================
 LBYARCH-MP2.slnx / LBYARCH-MP2.vcxproj : Visual Studio 64-bit (x64) solution and project files
 main.c             : C driver program (sample sanity check, memory allocation, kernel timing over 30 runs, first-10 element display, and exact correctness verification)
 daxpy.h            : Header file declaring daxpy_c and daxpy_asm
@@ -34,9 +33,9 @@ daxpy.asm          : NASM x86-64 scalar SIMD assembly implementation of the DAXP
 Images/Debug.png   : Console output screenshot in Debug | x64 mode
 Images/Release.png : Console output screenshot in Release | x64 mode
 
-======================================================================
+============================================
 3. COMPARATIVE EXECUTION TIME & PERFORMANCE ANALYSIS
-======================================================================
+============================================
 
 Each kernel was timed strictly around the function call (daxpy_c and daxpy_asm) using clock() across 30 runs per vector size in both Debug and Release (x64) configurations.
 
@@ -63,10 +62,10 @@ When switched to Release mode, the C compiler turns on optimizations that unroll
 Large Vector Sizes (Memory Limits):
 At smaller sizes like 2^20, the data fits closer to the CPU cache, so instruction efficiency matters more. At 2^28 (268,435,456 elements), the arrays are too large for the cache and both versions spend most of their time waiting on RAM, which is why their speeds become nearly identical in Release mode (0.279733s vs. 0.289233s).
 
-======================================================================
-4. PROGRAM OUTPUT & CORRECTNESS VERIFICATION
-======================================================================
 
+============================================
+4. PROGRAM OUTPUT & CORRECTNESS VERIFICATION
+============================================
 Correctness was verified in two stages:
 1. Specification Sanity Check: Using A = 2.0, X = {1.0, 2.0, 3.0}, and Y = {11.0, 12.0, 13.0}, confirming both kernels produce the expected output Z = {13.00, 16.00, 19.00}.
 2. Full Vector Verification: After each 30-run benchmark, the first 10 elements of Z are displayed for both C and x86-64 Assembly, and all n elements of Z_C and Z_Asm are checked for exact floating-point equality (Z_C[i] == Z_Asm[i]). Both Debug and Release modes passed with CORRECT across all tested vector sizes.
