@@ -4,7 +4,7 @@
 - Roca, Shaun Stephen (S30E)
 - Cameron, Mariazeta Kylie (S30E)
 
-**Demo Video (5–10 mins):** [Insert Google Drive / YouTube Link Here]
+**Demo Video (5–10 mins):** [https://drive.google.com/drive/folders/19uxV2d_c1Nx0pJx0bAwZoDduVSeC4Egm?usp=sharing]
 
 **1. PROJECT OVERVIEW**
 
