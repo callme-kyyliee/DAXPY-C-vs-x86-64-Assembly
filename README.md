@@ -71,5 +71,14 @@ Correctness was verified in two stages:
 1. Specification Sanity Check: Using A = 2.0, X = {1.0, 2.0, 3.0}, and Y = {11.0, 12.0, 13.0}, confirming both kernels produce the expected output Z = {13.00, 16.00, 19.00}.
 2. Full Vector Verification: After each 30-run benchmark, the first 10 elements of Z are displayed for both C and x86-64 Assembly, and all n elements of Z_C and Z_Asm are checked for exact floating-point equality (Z_C[i] == Z_Asm[i]). Both Debug and Release modes passed with CORRECT across all tested vector sizes.
 
-Debug Mode Output Screenshot: Images/Debug.png
-Release Mode Output Screenshot: Images/Release.png
+Debug Mode Output Screenshot: 
+<p align="center">
+<img src="Images/Debug.png" alt="Debug.png" width="400"/>
+</p>
+
+Release Mode Output Screenshot: 
+<p align="center">
+<img src="Images/Release.png" alt="Release.png" width="400"/>
+</p>
+
+
